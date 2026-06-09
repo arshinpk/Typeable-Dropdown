@@ -1,0 +1,49 @@
+.search-container {
+  width: 400px;
+  margin: 40px auto;
+}
+
+.search-title {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.country-list {
+  margin-top: 10px;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.country-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.country-item:last-child {
+  border-bottom: none;
+}
+
+.country-item:hover {
+  background-color: #f0f0f0;
+}
+
+.no-results {
+  padding: 10px;
+  text-align: center;
+  color: #666;
+}
